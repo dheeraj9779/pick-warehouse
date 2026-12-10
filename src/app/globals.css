@@ -8,6 +8,8 @@
   --device:#1b2a1e; --shadow:0 1px 2px rgba(27,42,30,.06),0 6px 20px rgba(27,42,30,.07);
   --grad: linear-gradient(135deg, #2f9e44 0%, #74b816 45%, #f76707 100%);
   --z-fz:#1c7ed6; --z-ch:#0c8599; --z-da:#e8a400; --z-dg:#d9480f; --z-bk:#ae3ec9; --z-gn:#5c7080;
+  --font-barlow: 'Arial Narrow'; --font-inter: Arial; --font-plex-mono: 'Courier New';
+  --font-nunito: 'Trebuchet MS'; --font-jakarta: 'Segoe UI';
   --f-display: var(--font-barlow), 'Arial Narrow', system-ui, sans-serif;
   --f-body: var(--font-inter), system-ui, -apple-system, 'Segoe UI', sans-serif;
   --f-mono: var(--font-plex-mono), ui-monospace, Menlo, Consolas, monospace;
